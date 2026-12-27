@@ -2,7 +2,7 @@
 
 Mutual TLS with SPIFFE-style workload identities, default-deny authorization and an audit trail, in Go. Real TLS connections between real servers on loopback.
 
-**Live demo:** https://gerardrecinto.github.io/zero-trust-mesh-lab/ shows the recorded result of every identity against every target, the certificate lifecycle (expiry, rotation, revocation, policy reload) and the audit log.
+**Live demo:** https://gerardrecinto.github.io/zero-trust-mesh/ shows the recorded result of every identity against every target, the certificate lifecycle (expiry, rotation, revocation, policy reload) and the audit log.
 
 A zero-trust workload identity and mTLS model.
 
